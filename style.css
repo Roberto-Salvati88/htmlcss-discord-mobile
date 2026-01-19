@@ -1,4 +1,4 @@
-/* RESET */
+
 * {
     margin: 0;
     padding: 0;
@@ -16,7 +16,7 @@ body {
     justify-content: center;
 }
 
-/* LARGHEZZA FISSA 512px */
+
 .app-container {
     width: 512px;
     display: flex;
@@ -24,7 +24,7 @@ body {
     align-items: center;
 }
 
-/* HERO */
+
 .hero {
     width: 100%;
     margin-bottom: 60px;
@@ -55,7 +55,7 @@ h1 {
     margin-bottom: 30px;
 }
 
-/* BUTTONS */
+
 .hero-buttons {
     width: 100%;
     display: flex;
@@ -82,7 +82,7 @@ h1 {
 .btn-white { background-color: white; color: #23272a; }
 .btn-blurple { background-color: #5865f2; color: white; }
 
-/* CARDS CON BONUS ICONA CENTRATA */
+
 .card-wrapper {
     position: relative;
     width: 90%;
@@ -104,7 +104,7 @@ h1 {
     padding: 70px 25px 30px 25px; /* Padding superiore alto per far posto all'icona */
 }
 
-/* GRADIENTI DAL MOCKUP BONUS */
+
 .card-purple {
     background: linear-gradient(180deg, #5865f2 0%, #3e4685 100%);
 }
@@ -127,7 +127,7 @@ h1 {
     margin-bottom: 30px;
 }
 
-/* VIDEO BOX */
+
 .media-box {
     width: 100%;
     border-radius: 20px;
@@ -141,7 +141,7 @@ h1 {
     display: block;
 }
 
-/* FOOTER */
+
 .footer {
     padding: 40px 0;
 }
