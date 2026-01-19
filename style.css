@@ -1,0 +1,151 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url('img/background.png');
+    background-size: cover;
+    background-position: center top;
+    background-attachment: fixed;
+    font-family: 'DM Sans', sans-serif;
+    color: white;
+    display: flex;
+    justify-content: center;
+}
+
+/* LARGHEZZA FISSA 512px */
+.app-container {
+    width: 512px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* HERO */
+.hero {
+    width: 100%;
+    margin-bottom: 60px;
+}
+
+.hero-banner {
+    width: 100%;
+    display: block;
+    margin-bottom: 30px;
+}
+
+.hero-content {
+    padding: 0 30px;
+    text-align: center;
+}
+
+h1 {
+    font-family: 'Sigmar', cursive;
+    font-size: 2.3rem;
+    text-transform: uppercase;
+    line-height: 1;
+    margin-bottom: 20px;
+}
+
+.hero-text {
+    font-size: 1.05rem;
+    line-height: 1.4;
+    margin-bottom: 30px;
+}
+
+/* BUTTONS */
+.hero-buttons {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+    border-radius: 35px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.btn i {
+    margin-right: 12px;
+    font-size: 1.4rem;
+}
+
+.btn-white { background-color: white; color: #23272a; }
+.btn-blurple { background-color: #5865f2; color: white; }
+
+/* CARDS CON BONUS ICONA CENTRATA */
+.card-wrapper {
+    position: relative;
+    width: 90%;
+    margin-top: 100px; /* Spazio per l'icona sporgente */
+    margin-bottom: 40px;
+}
+
+.card-icon {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, -50%); /* Centra l'icona a cavallo del bordo */
+    width: 110px;
+    z-index: 10;
+}
+
+.card {
+    border-radius: 40px;
+    padding: 70px 25px 30px 25px; /* Padding superiore alto per far posto all'icona */
+}
+
+/* GRADIENTI DAL MOCKUP BONUS */
+.card-purple {
+    background: linear-gradient(180deg, #5865f2 0%, #3e4685 100%);
+}
+
+.card-green {
+    background: linear-gradient(180deg, #5865f2 0%, #10b981 100%);
+}
+
+.card h2 {
+    font-family: 'Sigmar', cursive;
+    font-size: 1.8rem;
+    text-transform: uppercase;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.card p {
+    font-size: 1rem;
+    line-height: 1.4;
+    margin-bottom: 30px;
+}
+
+/* VIDEO BOX */
+.media-box {
+    width: 100%;
+    border-radius: 20px;
+    overflow: hidden;
+    background: black;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+}
+
+.media-box video {
+    width: 100%;
+    display: block;
+}
+
+/* FOOTER */
+.footer {
+    padding: 40px 0;
+}
+
+.footer-mascotte {
+    width: 130px;
+}
